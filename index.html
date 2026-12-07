@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Big Bang Academy</title>
+
+    <!-- bootstrap CSS -->
+     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+
+     <!-- EStilos propios -->
+      <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+     <!-- Barra de navegación -->
+    
+      <nav class="navbar navbar-expand-lg bg-body-tertiary py-2">
+       <div class="container-fluid px-4">
+
+        <a class="navbar-brand fs-4" href="index.html">
+            BIG BANG ACADEMY
+        </a>
+
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarTogglerDemo02"
+            aria-controls="navbarTogglerDemo02"
+            aria-expanded="false"
+            aria-label="Toggle navigation">
+
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarTogglerDemo02">
+
+            <ul class="navbar-nav ms-auto gap-lg-3 mb-2 mb-lg-0">
+
+                <li class="nav-item">
+                    <a class="nav-link active fs-5" href="index.html">Inicio</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link fs-5" href="nosotros.html">Nosotros</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link fs-5" href="programas.html">Cursos</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link fs-5" href="contacto.html">Contáctanos</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link fs-5" href="sitios_de_interes.html">Sitios de interés</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link fs-5" href="registro.html">Registro</a>
+                </li>
+
+                <li class="nav-item">
+                  <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modalLogin">
+                    Iniciar sesión
+                       </button>
+</li>
+
+            </ul>
+
+        </div>
+    </div>
+</nav>
+
+<!-- seccionn principal--------------- -->
+               
+<section class="bienvenida">
+
+    <div class="contenido-bienvenida"> 
+
+        <h1>¡Bienvenido a BIG BANG ACADEMY!</h1>
+
+        <p>
+            Somos una institución educativa dedicada a formar
+            personas para el futuro, ofreciendo cursos de
+            inteligencia artificial, programación e inglés.
+        </p>
+
+        <a href="programas.html" class="btn btn-primary">
+            Conoce nuestros cursos
+        </a>
+
+    </div>
+
+    <!-- -----------CARRUSEL--------- -->
+      <div class="imagen-bienvenida">
+
+
+        <div id="carouselExampleCaptions" class="carousel slide"  data-bs-interval="3000">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="img/inscripciones.avif" class="d-block w-100" alt="inscripciones">
+      <div class="carousel-caption d-none d-md-block">
+        <h5> INSCRIPCIONES ABIERTAS</h5>
+        <p>Tenemos inscripciones abiertas.¡Ánimate y formate con nosotros!</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="img/ingles.jfif" class="d-block w-100" alt="ingles">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>TENEMOS CURSOS DE INGLES </h5>
+        <p>Inscribete en nuestros cursos de ingles desde los 12 años</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="img/programador.webp" class="d-block w-100" alt="programador">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>La programación es el futuro</h5>
+        <p>Potencia tus habilidades y formate como todo un programador</p>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+  
+   </div>
+</section>
+
+  
+<!-- Sección de cursos destacados -->
+<section class="cursos-destacados">
+
+    <h2>Nuestros cursos</h2>
+
+    <div class="contenedor-cursos">
+
+        <!-- Curso de Inteligencia Artificial -->
+        <div class="card" style="width: 18rem;">
+            <img src="img/artificial.webp" class="card-img-top" alt="Inteligencia artificial">
+
+            <div class="card-body">
+                <h5 class="card-title">Inteligencia Artificial</h5>
+
+                <p class="card-text">
+                    Aprende sobre inteligencia artificial y descubre
+                    cómo utilizar las nuevas tecnologías.
+                </p>
+
+                <a href="programas.html" class="btn btn-primary">
+                    Conocer curso
+                </a>
+            </div>
+        </div>
+
+        <!-- Modal de inicio de sesión -->
+          <div class="modal fade" id="modalLogin" tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered">
+               <div class="modal-content">
+
+               <div class="modal-header">
+                <h5 class="modal-title">Iniciar sesión</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+
+            <div class="modal-body">
+
+                <form id="formLogin">
+
+                    <label for="usuarioLogin" class="form-label">Usuario</label>
+                    <input type="text" id="usuarioLogin" class="form-control mb-3" required>
+
+                    <label for="claveLogin" class="form-label">Contraseña</label>
+                    <input type="password" id="claveLogin" class="form-control mb-3" required>
+
+                    <button type="submit" class="btn btn-primary w-100">
+                        Entrar
+                    </button>
+
+                </form>
+
+                <p class="text-center mt-3">
+                    ¿No tienes cuenta?
+                    <a href="registro.html">Regístrate aquí</a>
+                </p>
+
+            </div>
+
+        </div>
+    </div>
+</div>
+
+        <!-- Curso de Programación -->
+        <div class="card" style="width: 18rem;">
+            <img src="img/curso-pro.webp" class="card-img-top" alt="Programación">
+
+            <div class="card-body">
+                <h5 class="card-title">Programación</h5>
+
+                <p class="card-text">
+                    Desarrolla tus habilidades aprendiendo a crear
+                    páginas web y aplicaciones.
+                </p>
+
+                <a href="programas.html" class="btn btn-primary">
+                    Conocer curso
+                </a>
+            </div>
+        </div>
+
+        <!-- Curso de Inglés -->
+        <div class="card" style="width: 20rem;">
+            <img src="img/curso-in.jpg" class="card-img-top" alt="Inglés">
+
+            <div class="card-body">
+                <h5 class="card-title">Inglés</h5>
+
+                <p class="card-text">
+                    Aprende inglés y mejora tus habilidades
+                    para comunicarte con el mundo.
+                </p>
+
+                <a href="programas.html" class="btn btn-primary">
+                    Conocer curso
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+ <!-- ---------------seccion nosotros--------------- -->
+
+    <section class="nosotros">
+        <h1>¿Quiénes somos?</h1>
+
+        <p>
+            BIG BANG ACADEMY es una institución educativa comprometida
+            con la formación de personas mediante cursos de inteligencia
+            artificial, programación e inglés, brindando conocimientos
+            y habilidades para los retos del mundo actual.
+        </p>
+
+        <div class="contenedor-mision-vision">
+
+            <div class="mision">
+                <h2>Nuestra misión</h2>
+                <p>
+                    Ofrecer educación de calidad y accesible que permita
+                    desarrollar habilidades tecnológicas y comunicativas,
+                    preparando a nuestros estudiantes para nuevas oportunidades.
+                </p>
+            </div>
+
+            <div class="vision">
+                <h2>Nuestra visión</h2>
+                <p>
+                    Ser una institución reconocida por su compromiso con
+                    la educación y la innovación, formando personas capaces
+                    de transformar su futuro a través del conocimiento.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- --------SECCION CURSOS--------- -->
+
+<section class="pagina-cursos">
+
+    <h1>NUESTROS CURSOS</h1>
+    <p class="introduccion-cursos">
+        En BIG BANG ACADEMY ofrecemos programas de formación
+        diseñados para desarrollar habilidades y prepararte
+        para los desafíos del futuro.
+    </p>
+
+    <!-- CURSO 1: PROGRAMACIÓN -->
+    <div class="curso">
+        <div class="curso-imagen">
+            <img src="img/img-curso-pro.webp" alt="Curso de programación">
+        </div>
+
+        <div class="curso-informacion">
+            <h2>01. PROGRAMACIÓN</h2>
+
+            <p>
+                Aprende a diseñar y desarrollar páginas web,
+                aplicaciones y soluciones tecnológicas. Durante
+                tu formación conocerás lenguajes y herramientas
+                fundamentales para el desarrollo de software.
+            </p>
+
+            <p><strong>Duración:</strong> 6 trimestres.</p>
+            <p><strong>Modalidad:</strong> Virtual.</p>
+            <p><strong>Contenidos:</strong> HTML, CSS, JavaScript,
+            Python, bases de datos y desarrollo de aplicaciones.</p>
+            <p><strong>Habilidades:</strong> Pensamiento lógico,
+            resolución de problemas y creación de proyectos.</p>
+            <p><strong>Certificación:</strong> Certificado de finalización.</p>
+        </div>
+    </div>
+
+    <!-- CURSO 2: INTELIGENCIA ARTIFICIAL -->
+    <div class="curso curso-invertido">
+        <div class="curso-imagen">
+            <img src="img/curso-IA.webp" alt="Curso de inteligencia artificial">
+        </div>
+
+        <div class="curso-informacion">
+            <h2>02. INTELIGENCIA ARTIFICIAL</h2>
+
+            <p>
+                Descubre cómo funciona la inteligencia artificial
+                y aprende a utilizar herramientas inteligentes
+                para optimizar actividades, analizar información
+                y desarrollar soluciones innovadoras.
+            </p>
+
+            <p><strong>Duración:</strong> 4 trimestres.</p>
+            <p><strong>Modalidad:</strong> Virtual.</p>
+            <p><strong>Contenidos:</strong> Fundamentos de IA,
+            aprendizaje automático, herramientas inteligentes
+            y automatización.</p>
+            <p><strong>Habilidades:</strong> Análisis de información,
+            pensamiento crítico y creación de soluciones con IA.</p>
+            <p><strong>Certificación:</strong> Certificado de finalización.</p>
+        </div>
+    </div>
+
+    <!-- CURSO 3: INGLÉS -->
+    <div class="curso">
+        <div class="curso-imagen">
+            <img src="img/curso-english.jfif" alt="Curso de inglés">
+        </div>
+
+        <div class="curso-informacion">
+            <h2>03. INGLÉS</h2>
+
+            <p>
+                Desarrolla tus habilidades para comunicarte en
+                inglés en diferentes situaciones. Aprende vocabulario,
+                gramática y expresiones que te ayudarán en tu vida
+                académica, personal y profesional.
+            </p>
+
+            <p><strong>Duración:</strong> 3 trimestres.</p>
+            <p><strong>Modalidad:</strong> Virtual.</p>
+            <p><strong>Contenidos:</strong> Gramática, vocabulario,
+            pronunciación, lectura, escritura y comprensión auditiva.</p>
+            <p><strong>Habilidades:</strong> Comunicación oral,
+            comprensión de textos y expresión escrita.</p>
+            <p><strong>Certificación:</strong> Certificado de finalización.</p>
+        </div>
+    </div>
+
+</section>
+
+<!-- ------------SECCION CONTACTO---------- -->
+
+
+
+
+    <section class="pagina-contacto">
+
+        <h1>CONTÁCTANOS</h1>
+
+        <p>
+            ¿Tienes preguntas sobre nuestros cursos?
+            Estamos aquí para ayudarte.
+        </p>
+
+        <div class="formulario-contacto">
+
+            <form>
+
+                <label for="nombre">Nombre completo</label>
+                <input type="text" id="nombre" name="nombre"
+                       placeholder="Escribe tu nombre" required>
+
+                <label for="correo">Correo electrónico</label>
+                <input type="email" id="correo" name="correo"
+                       placeholder="ejemplo@correo.com" required>
+
+                <label for="telefono">Teléfono</label>
+                <input type="tel" id="telefono" name="telefono"
+                       placeholder="Escribe tu teléfono" required>
+
+                <label for="mensaje">Mensaje</label>
+                <textarea id="mensaje" name="mensaje" rows="5"
+                          placeholder="Escribe tu mensaje" required></textarea>
+
+                <button type="submit">Enviar mensaje</button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <!-- SECCION SITIOS DE INTERES-------------- -->
+       <section class="sitios-interes">
+
+        <h1>SITIOS DE INTERÉS</h1>
+
+        <p>Explora plataformas y recursos para complementar tu aprendizaje.</p>
+
+        <div class="lista-sitios">
+
+            <div>
+                <h3>Programación</h3>
+                <p>Aprende desarrollo web y programación.</p>
+                <a href="https://www.w3schools.com/" target="_blank">W3Schools</a>
+            </div>
+
+            <div>
+                <h3>Inteligencia Artificial</h3>
+                <p>Conoce herramientas y recursos de inteligencia artificial.</p>
+                <a href="https://www.ibm.com/topics/artificial-intelligence" target="_blank">IBM - Inteligencia Artificial</a>
+            </div>
+
+            <div>
+                <h3>Inglés</h3>
+                <p>Practica inglés y mejora tus habilidades.</p>
+                <a href="https://www.britishcouncil.org/english" target="_blank">British Council</a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- --------------seccion registro----------- -->
+      <section class="pagina-registro">
+
+        <h1>REGISTRO DE ESTUDIANTES</h1>
+        <p>Únete a BIG BANG ACADEMY y comienza tu formación.</p>
+
+        <div class="formulario-registro">
+
+            <form id="formRegistro">
+
+                <label for="nombreRegistro">Nombre completo</label>
+                <input type="text" id="nombreRegistro" required>
+
+                <label for="documento">Número de documento</label>
+                <input type="text" id="documento" required>
+
+                <label for="correoRegistro">Correo electrónico</label>
+                <input type="email" id="correoRegistro" required>
+
+                <label for="usuario">Nombre de usuario</label>
+                <input type="text" id="usuario" required>
+
+                <label for="clave">Contraseña</label>
+                <input type="password" id="clave" required>
+
+                <label for="confirmarClave">Confirmar contraseña</label>
+                <input type="password" id="confirmarClave" required>
+
+                <button type="submit">Registrarme</button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/funciones.js"></script>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+   
+
+
+
+    
+
+    <!-- bootstrap java -->
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"> </script>
+
+     <!-- java propio -->
+      <script src="js/funciones.js"></script>
+
+    
+</body>
+</html>

@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuestros cursos - BIG BANG ACADEMY</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+    <!-- Barra de navegación -->
+    
+<nav class="navbar navbar-expand-lg bg-body-tertiary py-2">
+    <div class="container-fluid px-4">
+
+        <a class="navbar-brand fs-4" href="index.html">
+            BIG BANG ACADEMY
+        </a>
+
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarTogglerDemo02"
+            aria-controls="navbarTogglerDemo02"
+            aria-expanded="false"
+            aria-label="Toggle navigation">
+
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarTogglerDemo02">
+
+            <ul class="navbar-nav ms-auto gap-lg-3 mb-2 mb-lg-0">
+
+                <li class="nav-item">
+                    <a class="nav-link active fs-5" href="index.html">Inicio</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link fs-5" href="nosotros.html">Nosotros</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link fs-5" href="programas.html">Cursos</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link fs-5" href="contacto.html">Contáctanos</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link fs-5" href="sitios_de_interes.html">Sitios de interés</a>
+                </li>
+
+                 <li class="nav-item">
+                    <a class="nav-link fs-5" href="registro.html">Registro</a>
+                </li>
+
+                <li class="nav-item">
+                  <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modalLogin">
+                    Iniciar sesión
+                       </button>
+
+            </ul>
+
+        </div>
+    </div>
+</nav>
+
+   
+<section class="pagina-cursos">
+
+    <h1>NUESTROS CURSOS</h1>
+    <p class="introduccion-cursos">
+        En BIG BANG ACADEMY ofrecemos programas de formación
+        diseñados para desarrollar habilidades y prepararte
+        para los desafíos del futuro.
+    </p>
+
+    <!-- CURSO 1: PROGRAMACIÓN -->
+    <div class="curso">
+        <div class="curso-imagen">
+            <img src="img/img-curso-pro.webp" alt="Curso de programación">
+        </div>
+
+        <div class="curso-informacion">
+            <h2>01. PROGRAMACIÓN</h2>
+
+            <p>
+                Aprende a diseñar y desarrollar páginas web,
+                aplicaciones y soluciones tecnológicas. Durante
+                tu formación conocerás lenguajes y herramientas
+                fundamentales para el desarrollo de software.
+            </p>
+
+            <p><strong>Duración:</strong> 6 trimestres.</p>
+            <p><strong>Modalidad:</strong> Virtual.</p>
+            <p><strong>Contenidos:</strong> HTML, CSS, JavaScript,
+            Python, bases de datos y desarrollo de aplicaciones.</p>
+            <p><strong>Habilidades:</strong> Pensamiento lógico,
+            resolución de problemas y creación de proyectos.</p>
+            <p><strong>Certificación:</strong> Certificado de finalización.</p>
+        </div>
+    </div>
+
+    <!-- CURSO 2: INTELIGENCIA ARTIFICIAL -->
+    <div class="curso curso-invertido">
+        <div class="curso-imagen">
+            <img src="img/curso-IA.webp" alt="Curso de inteligencia artificial">
+        </div>
+
+        <div class="curso-informacion">
+            <h2>02. INTELIGENCIA ARTIFICIAL</h2>
+
+            <p>
+                Descubre cómo funciona la inteligencia artificial
+                y aprende a utilizar herramientas inteligentes
+                para optimizar actividades, analizar información
+                y desarrollar soluciones innovadoras.
+            </p>
+
+            <p><strong>Duración:</strong> 4 trimestres.</p>
+            <p><strong>Modalidad:</strong> Virtual.</p>
+            <p><strong>Contenidos:</strong> Fundamentos de IA,
+            aprendizaje automático, herramientas inteligentes
+            y automatización.</p>
+            <p><strong>Habilidades:</strong> Análisis de información,
+            pensamiento crítico y creación de soluciones con IA.</p>
+            <p><strong>Certificación:</strong> Certificado de finalización.</p>
+        </div>
+    </div>
+
+    <!-- CURSO 3: INGLÉS -->
+    <div class="curso">
+        <div class="curso-imagen">
+            <img src="img/curso-english.jfif" alt="Curso de inglés">
+        </div>
+
+        <div class="curso-informacion">
+            <h2>03. INGLÉS</h2>
+
+            <p>
+                Desarrolla tus habilidades para comunicarte en
+                inglés en diferentes situaciones. Aprende vocabulario,
+                gramática y expresiones que te ayudarán en tu vida
+                académica, personal y profesional.
+            </p>
+
+            <p><strong>Duración:</strong> 3 trimestres.</p>
+            <p><strong>Modalidad:</strong> Virtual.</p>
+            <p><strong>Contenidos:</strong> Gramática, vocabulario,
+            pronunciación, lectura, escritura y comprensión auditiva.</p>
+            <p><strong>Habilidades:</strong> Comunicación oral,
+            comprensión de textos y expresión escrita.</p>
+            <p><strong>Certificación:</strong> Certificado de finalización.</p>
+        </div>
+    </div>
+
+</section>
+
+<!-- Modal de inicio de sesión -->
+          <div class="modal fade" id="modalLogin" tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered">
+               <div class="modal-content">
+
+               <div class="modal-header">
+                <h5 class="modal-title">Iniciar sesión</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+
+            <div class="modal-body">
+
+                <form id="formLogin">
+
+                    <label for="usuarioLogin" class="form-label">Usuario</label>
+                    <input type="text" id="usuarioLogin" class="form-control mb-3" required>
+
+                    <label for="claveLogin" class="form-label">Contraseña</label>
+                    <input type="password" id="claveLogin" class="form-control mb-3" required>
+
+                    <button type="submit" class="btn btn-primary w-100">
+                        Entrar
+                    </button>
+
+                </form>
+
+                <p class="text-center mt-3">
+                    ¿No tienes cuenta?
+                    <a href="registro.html">Regístrate aquí</a>
+                </p>
+
+            </div>
+
+        </div>
+    </div>
+</div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/funciones.js"></script>
+
+</body>
+</html>

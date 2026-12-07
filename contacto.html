@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - BIG BANG ACADEMY</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary py-2">
+       <div class="container-fluid px-4">
+
+        <a class="navbar-brand fs-4" href="index.html">
+            BIG BANG ACADEMY
+        </a>
+
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarTogglerDemo02"
+            aria-controls="navbarTogglerDemo02"
+            aria-expanded="false"
+            aria-label="Toggle navigation">
+
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarTogglerDemo02">
+
+            <ul class="navbar-nav ms-auto gap-lg-3 mb-2 mb-lg-0">
+
+                <li class="nav-item">
+                    <a class="nav-link active fs-5" href="index.html">Inicio</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link fs-5" href="nosotros.html">Nosotros</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link fs-5" href="programas.html">Cursos</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link fs-5" href="contacto.html">Contáctanos</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link fs-5" href="sitios_de_interes.html">Sitios de interés</a>
+                </li>
+
+                 <li class="nav-item">
+                    <a class="nav-link fs-5" href="registro.html">Registro</a>
+                </li>
+
+                <li class="nav-item">
+                  <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modalLogin">
+                    Iniciar sesión
+                       </button>
+
+            </ul>
+
+        </div>
+    </div>
+</nav>
+
+    <section class="pagina-contacto">
+
+        <h1>CONTÁCTANOS</h1>
+
+        <p>
+            ¿Tienes preguntas sobre nuestros cursos?
+            Estamos aquí para ayudarte.
+        </p>
+
+        <div class="formulario-contacto">
+
+            <form>
+
+                <label for="nombre">Nombre completo</label>
+                <input type="text" id="nombre" name="nombre"
+                       placeholder="Escribe tu nombre" required>
+
+                <label for="correo">Correo electrónico</label>
+                <input type="email" id="correo" name="correo"
+                       placeholder="ejemplo@correo.com" required>
+
+                <label for="telefono">Teléfono</label>
+                <input type="tel" id="telefono" name="telefono"
+                       placeholder="Escribe tu teléfono" required>
+
+                <label for="mensaje">Mensaje</label>
+                <textarea id="mensaje" name="mensaje" rows="5"
+                          placeholder="Escribe tu mensaje" required></textarea>
+
+                <button type="submit">Enviar mensaje</button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <!-- Modal de inicio de sesión -->
+          <div class="modal fade" id="modalLogin" tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered">
+               <div class="modal-content">
+
+               <div class="modal-header">
+                <h5 class="modal-title">Iniciar sesión</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+
+            <div class="modal-body">
+
+                <form id="formLogin">
+
+                    <label for="usuarioLogin" class="form-label">Usuario</label>
+                    <input type="text" id="usuarioLogin" class="form-control mb-3" required>
+
+                    <label for="claveLogin" class="form-label">Contraseña</label>
+                    <input type="password" id="claveLogin" class="form-control mb-3" required>
+
+                    <button type="submit" class="btn btn-primary w-100">
+                        Entrar
+                    </button>
+
+                </form>
+
+                <p class="text-center mt-3">
+                    ¿No tienes cuenta?
+                    <a href="registro.html">Regístrate aquí</a>
+                </p>
+
+            </div>
+
+        </div>
+    </div>
+</div>
+
+    
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/funciones.js"></script>
+
+</body>
+</html>
